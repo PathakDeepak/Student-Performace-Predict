@@ -1,0 +1,43 @@
+{
+	"ulid": "01KR48TG4PMFQ1M7JWQFQC7DDD",
+	"minTime": 1778178170424,
+	"maxTime": 1778241600000,
+	"stats": {
+		"numSamples": 1315,
+		"numFloatSamples": 1315,
+		"numSeries": 5,
+		"numChunks": 46
+	},
+	"compaction": {
+		"level": 3,
+		"sources": [
+			"01KR255ABH3YXR9S7VVPGRAVW5",
+			"01KR2D3KPCTTZ214CT10C0YNQ5",
+			"01KR2M2631C1FE0TKDDHPR0484",
+			"01KR2T4XP2N0S1RCBZB3WW5MDA",
+			"01KR309EAZFPDF1VQ7MXB0PCN0",
+			"01KR378M0JJK63FHN8ZK71FW4R",
+			"01KR3E05G4H8F0HHWD5MBM25ZF",
+			"01KR3MGZ1AJY3CWZ10X80B752W",
+			"01KR3VAC0V2SJ5N5QJSPD771CC"
+		],
+		"parents": [
+			{
+				"ulid": "01KR309ENVN31NK8HCDKF6CP6A",
+				"minTime": 1778178170424,
+				"maxTime": 1778198400000
+			},
+			{
+				"ulid": "01KR3MGZEF58EP5DATHKFBD0RY",
+				"minTime": 1778199027809,
+				"maxTime": 1778220000000
+			},
+			{
+				"ulid": "01KR48TFT4BYTBYDR5D8YJCNPH",
+				"minTime": 1778220260574,
+				"maxTime": 1778241600000
+			}
+		]
+	},
+	"version": 1
+}
